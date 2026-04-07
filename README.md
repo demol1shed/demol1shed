@@ -1,4 +1,4 @@
-# Hi there, I'm demol1shed! 👋
+# Hi there, I'm demol1shed!
 
 I'm a 2nd-year Computer Science student passionate about the intersection of low-level systems engineering, game development, and cybersecurity.
 ### 🔭 What I'm working on
