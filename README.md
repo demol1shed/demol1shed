@@ -3,6 +3,7 @@
 I'm a 2nd-year Computer Science student passionate about the intersection of low-level systems engineering, game development, and cybersecurity.
 ### 🔭 What I'm working on
 - 🖼️ Developing a **custom `.ppm` image viewer** from scratch using C++.
+- 🔐 Recently started to make my own **RSA Encryption** cryptosystem using C++ without any external libraries.
 - 🎮 Currently working on a **game development** project with my team, experimenting with everything from physics-based sumo mechanics to tower defense roguelites.
 - 🛡️ Expanding my practical knowledge in Linux system administration and **cybersecurity** with a future desire to get a certificate.
 
@@ -33,4 +34,4 @@ I'm a 2nd-year Computer Science student passionate about the intersection of low
 </p>
 
 ---
-📫 **Let's connect!** Always open to collaborating on open-source tools, participating in game jams, or discussing CTF strategies.
+📫 **Let's connect!** Always open to collaborating on open-source tools, participating in game jams.
