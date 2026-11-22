@@ -47,6 +47,13 @@ I'm a 3rd-year Computer Science student passionate about the intersection of **l
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
+## 📊 GitHub stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=demol1shed&show_icons=true&hide_border=true&theme=radical" alt="demol1shed's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=demol1shed&layout=compact&hide_border=true&theme=radical" alt="Top Languages" />
+</p>
+
 ---
 
 📫 **Let's connect!** Always open to collaborating on open-source tools and participating in game jams.
