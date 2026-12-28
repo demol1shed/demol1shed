@@ -50,8 +50,8 @@ I'm a 3rd-year Computer Science student passionate about the intersection of **l
 ## 📊 GitHub stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=demol1shed&show_icons=true&hide_border=true&theme=radical" alt="demol1shed's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=demol1shed&layout=compact&hide_border=true&theme=radical" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=demol1shed&theme=radical" alt="demol1shed's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=demol1shed&theme=radical" alt="Top Languages" />
 </p>
 
 ---
