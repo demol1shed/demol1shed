@@ -8,17 +8,18 @@ I'm a 3rd-year Computer Science student passionate about the intersection of **l
 
 ## 🔭 What I'm working on
 
-- 🔐 [**nilkey**](https://github.com/demol1shed/nilkey): a zero-knowledge CLI password vault in C++20 (libsodium, Argon2id, XChaCha20-Poly1305).
-- 🎨 [**PaletteMaker**](https://github.com/demol1shed/PaletteMaker): a desktop app that extracts color palettes (hex / RGB / CMYK) from images. C#, Avalonia, Linux and Windows 11.
-- 🔤 [**vglyph**](https://github.com/demol1shed/vglyph): a fast ASCII art converter and player for photos, GIFs and videos. C++20, FFmpeg, pre-alpha.
-- 🎮 Game development with my team, from physics-based sumo mechanics to tower defense roguelites.
-- 🛡️ Expanding my Linux administration and **cybersecurity** knowledge, aiming for a certificate.
+- 🔐 [**nilkey**](https://github.com/demol1shed/nilkey): a zero-knowledge CLI password vault with fuzz-tested parsers. C++20, libsodium (Argon2id, XChaCha20-Poly1305), pre-alpha.
+- 🎨 [**PaletteMaker**](https://github.com/demol1shed/PaletteMaker): an app that extracts color palettes from images and builds color harmonies, with export to CSS, JSON, GIMP and Adobe formats. C#, Avalonia, Linux and Windows 11, Android release pending.
+- 🔤 [**vglyph**](https://github.com/demol1shed/vglyph): a fast ASCII art converter and terminal player for photos, GIFs and videos, with export to text, PNG, GIF and MP4. C++20, FFmpeg, pre-alpha.
+- ☁️ [**Procedural3DCloudGeneration**](https://github.com/demol1shed/Procedural3DCloudGeneration): a deterministic procedural cloud system with a low poly style, where one seed always gives the same sky. C#, Unity 6 (URP).
+- 🎮 Game development with my team, from game jams to near-ready Steam releases.
+- 🛡️ Continuing my **cybersecurity** training with Türkiye Siber Vatan 2027 and web security labs.
 
 ## ✅ Finished projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [CustomPPMImageViewer](https://github.com/demol1shed/CustomPPMImageViewer) | `.ppm` image viewer built from scratch | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| [CustomPPMImageViewer](https://github.com/demol1shed/CustomPPMImageViewer) | `.ppm` image viewer with a hand-written parser, multithreaded loading, pan and zoom | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 | [RSAEncryptionFromScratch](https://github.com/demol1shed/RSAEncryptionFromScratch) | RSA cryptosystem with no external libraries | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 | [DVD-Film-Kiralama](https://github.com/demol1shed/DVD-Film-Kiralama) | DVD rental client-server app over local network ports with a database, runs on Ubuntu 24.04 and Windows 11 | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 
@@ -40,6 +41,7 @@ I'm a 3rd-year Computer Science student passionate about the intersection of **l
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/Avalonia-8B44AC?style=for-the-badge&logo=avaloniaui&logoColor=white" alt="Avalonia" />
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
   <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
